@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>HN Monitor</title>
+</head>
+<body>
+  <h1>Hacker News — Latest Stories</h1>
+  <table border="1">
+    <tr>
+      <th>Title</th>
+      <th>Points</th>
+      <th>Author</th>
+      <th>Age</th>
+    </tr>
+
+    {% for story in stories %}   <!-- loop through every story -->
+    <tr>
+      <td><a href="{{ story.url }}">{{ story.title }}</a></td>
+      <td>{{ story.points }}</td>
+      <td>{{ story.author }}</td>
+      <td>{{ story.age }}</td>
+    </tr>
+    {% endfor %}
+
+  </table>
+</body>
+</html>
