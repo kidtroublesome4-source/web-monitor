@@ -1,0 +1,12 @@
+requests
+beautifulsoup
+flask
+json
+Path
+os
+smtplib
+schedule
+time
+MIMEMultipart
+MIMEText
+scrape_hn_newest
